@@ -1,0 +1,107 @@
+.investigation-card {
+  position: relative;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(16px);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+.investigation-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: var(--border-medium);
+  box-shadow: var(--shadow-glow), var(--shadow-lg);
+}
+.investigation-card-bar {
+  height: 3px;
+  width: 100%;
+}
+.investigation-card-delete {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-danger-bg);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+  opacity: 0;
+  transition: all var(--transition-fast);
+  z-index: 2;
+}
+.investigation-card-delete:hover {
+  background: rgba(239, 68, 68, 0.25);
+  transform: scale(1.1);
+}
+.investigation-card:hover .investigation-card-delete {
+  opacity: 1;
+}
+.investigation-card-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.investigation-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.investigation-card-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+.investigation-card-desc {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.5;
+}
+.investigation-card-target {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: var(--color-primary-muted);
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  color: var(--color-primary-hover);
+  width: fit-content;
+}
+.investigation-card-stats {
+  display: flex;
+  gap: 16px;
+}
+.investigation-card-stat {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.investigation-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.investigation-card-footer {
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+.investigation-card-time {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}

@@ -1,0 +1,19 @@
+.investigation-workspace {
+  display: flex;
+  height: calc(100vh - var(--topbar-height));
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+.investigation-workspace-center {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  animation: fadeIn var(--transition-slow) ease-out;
+}
+.investigation-workspace-graph {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}

@@ -1,0 +1,167 @@
+/* =========================================================
+   TopBar – fixed top navigation bar
+   ========================================================= */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--topbar-height, 56px);
+  z-index: 100;
+  background: rgba(13, 13, 26, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Inner wrapper */
+.topbar-inner {
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+/* ---- Logo ---- */
+.topbar-logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-decoration: none;
+}
+
+.topbar-logo-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  background: linear-gradient(135deg, var(--color-primary, #6366f1), var(--color-secondary, #8b5cf6));
+  border-radius: 8px;
+}
+
+.topbar-logo-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--color-primary, #6366f1), var(--color-secondary, #8b5cf6));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---- Breadcrumb ---- */
+.topbar-breadcrumb {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.875rem;
+  color: var(--text-muted, #64748b);
+}
+
+.topbar-breadcrumb-item {
+  color: var(--text-muted, #64748b);
+  transition: color 0.15s ease;
+}
+
+.topbar-breadcrumb-item.active {
+  color: var(--text-primary, #f1f5f9);
+}
+
+.topbar-breadcrumb-item.link {
+  text-decoration: none;
+  color: var(--text-muted, #64748b);
+}
+
+.topbar-breadcrumb-item.link:hover {
+  color: var(--text-primary, #f1f5f9);
+}
+
+.topbar-breadcrumb-sep {
+  color: var(--text-muted, #64748b);
+  opacity: 0.5;
+  user-select: none;
+}
+
+/* ---- Actions (right) ---- */
+.topbar-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Model selector dropdown */
+.topbar-select {
+  background: var(--bg-surface-2, #1e1e3a);
+  border: 1px solid var(--border-subtle, #2a2a4a);
+  color: var(--text-secondary, #94a3b8);
+  padding: 6px 28px 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  font-family: var(--font-body, inherit);
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2394a3b8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.topbar-select:hover {
+  border-color: var(--border-medium, #3a3a5c);
+}
+
+.topbar-select:focus {
+  border-color: var(--color-primary, #6366f1);
+  outline: none;
+}
+
+.topbar-select option {
+  background: var(--bg-surface-2, #1e1e3a);
+  color: var(--text-secondary, #94a3b8);
+}
+
+/* Icon button */
+.topbar-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted, #64748b);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.topbar-btn:hover {
+  background: var(--bg-glass-hover, rgba(255, 255, 255, 0.06));
+  color: var(--text-primary, #f1f5f9);
+}
+
+/* User avatar */
+.topbar-avatar {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--color-primary, #6366f1), var(--color-secondary, #8b5cf6));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+}
+
+.topbar-avatar:hover {
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.4);
+}

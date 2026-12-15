@@ -1,0 +1,181 @@
+.playbooks-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.playbooks-modal {
+  background-color: #1e1e2e;
+  border-radius: 12px;
+  width: 800px;
+  max-width: 90vw;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.playbooks-modal-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #181825;
+}
+
+.playbooks-modal-header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #cdd6f4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #a6adc8;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0;
+  line-height: 1;
+}
+
+.close-btn:hover {
+  color: #f38ba8;
+}
+
+.playbooks-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.playbooks-intro {
+  color: #bac2de;
+  margin-bottom: 24px;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.playbooks-error {
+  background-color: rgba(243, 139, 168, 0.1);
+  color: #f38ba8;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(243, 139, 168, 0.2);
+}
+
+.playbooks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.playbook-card {
+  background-color: #313244;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid transparent;
+  position: relative;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.playbook-card:hover {
+  transform: translateY(-2px);
+  border-color: #89b4fa;
+}
+
+.playbook-card.recommended {
+  border-color: #a6e3a1;
+  background-color: rgba(166, 227, 161, 0.05);
+}
+
+.playbook-badge {
+  position: absolute;
+  top: -10px;
+  right: 20px;
+  background-color: #a6e3a1;
+  color: #11111b;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(166, 227, 161, 0.3);
+}
+
+.playbook-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.2rem;
+  color: #89b4fa;
+}
+
+.playbook-desc {
+  color: #a6adc8;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.playbook-steps {
+  background-color: #1e1e2e;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.playbook-steps strong {
+  color: #cdd6f4;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.playbook-steps ol {
+  margin: 0;
+  padding-left: 20px;
+  color: #bac2de;
+  font-size: 0.85rem;
+}
+
+.playbook-steps li {
+  margin-bottom: 6px;
+}
+
+.playbook-actions-list {
+  color: #f9e2af;
+  font-family: monospace;
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+.playbook-launch-btn {
+  background-color: #89b4fa;
+  color: #11111b;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.playbook-launch-btn:hover {
+  background-color: #b4befe;
+}
